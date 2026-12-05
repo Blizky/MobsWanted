@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: MobsWanted
+## Notes: Marks visible creatures related to your active quest objectives.
+## Author: Alex Blizky
+## Version: 1.4.8
+## SavedVariables: MobsWantedDB, QuestMobTagDB
+MobsWanted.lua
